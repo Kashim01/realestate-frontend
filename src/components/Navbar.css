@@ -1,0 +1,76 @@
+.custom-navbar {
+    font-size: 0.87rem; /* make all smaller */
+    background-color: #17e6e6 !important; /* Aqua */
+}
+
+.custom-navbar .navbar-brand {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #222 !important;
+}
+
+.custom-navbar .nav-link {
+    font-size: 0.87rem;
+    margin-left: 10px;
+    color: #1a1a1a !important;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #007d7d !important;
+}
+
+.custom-navbar .dropdown-menu {
+    font-size: 0.87rem;
+    background-color: #e0fcfc;
+}
+
+.custom-navbar .dropdown-item {
+    font-size: 0.87rem;
+    color: #1a1a1a !important;
+}
+
+.custom-navbar .dropdown-item:hover,
+.custom-navbar .dropdown-item:focus {
+    color: #1a1a1a !important;
+    background-color: #b6f5f5 !important;
+}
+
+.custom-navbar .search-form input {
+    border-radius: 20px;
+    font-size: 0.87rem;
+    color: #1a1a1a;
+    background: #c2fafa;
+    border: 1px solid #1a1a1a;
+}
+
+.custom-navbar .btn,
+.custom-navbar .btn-outline-light,
+.custom-navbar .btn-outline-danger,
+.custom-navbar .btn-warning {
+    font-size: 0.87rem;
+    border-radius: 20px;
+    padding: 0.26rem 0.87rem;
+    color: #1a1a1a !important;
+    background: #e0fcfc !important;
+    border-color: #1a1a1a !important;
+}
+
+.custom-navbar .btn:hover,
+.custom-navbar .btn-outline-light:hover,
+.custom-navbar .btn-outline-danger:hover,
+.custom-navbar .btn-warning:hover {
+    background: #b6f5f5 !important;
+    color: #1a1a1a !important;
+}
+
+.custom-navbar .social-icons .nav-link {
+    color: #1a1a1a !important;
+    font-size: 0.95rem;
+    margin-left: 10px;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .social-icons .nav-link:hover {
+    color: #0ca2a2 !important;
+}
